@@ -1,7 +1,7 @@
 {
   "hw_profile": "ESP32_CYD_2432S028R",
   "stable": {
-    "version": "1.9.0.0",
+    "version": "1.9.0.1",
     "bin_url": ""
   }
 }
